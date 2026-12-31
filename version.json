@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.0.7",
-  "latestCode": 7,
-  "downloadUrl": "https://github.com/dkp5897/chaukas-releases/releases/download/v1.0.7/Chaukas-v1.0.7-debug.apk",
-  "notes": "Add In-App Update Checker and public releases publish pipeline",
-  "publishedAt": "2026-12-31T22:36:20.716Z"
+  "latestVersion": "1.0.8",
+  "latestCode": 8,
+  "downloadUrl": "https://github.com/dkp5897/chaukas-releases/releases/download/v1.0.8/Chaukas-v1.0.8-debug.apk",
+  "notes": "Add permanent Android signing keystore for seamless in-place updates",
+  "publishedAt": "2026-12-31T22:49:10.836Z"
 }
